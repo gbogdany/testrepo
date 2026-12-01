@@ -1,3 +1,3 @@
 FROM busybox
 
-CMD ["echo", "Üdv a docker konténerből!"]
+CMD ["echo", "Greetings from the docker container"]
